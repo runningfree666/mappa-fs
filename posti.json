@@ -1159,5 +1159,17 @@
   "indirizzo": "Via Monte Grappa, 62",
   "categoria": "Carne / Varie",
   "maps": "https://maps.app.goo.gl/q4nEDqJifLEr1qLQ6"
+ },
+ {
+  "id": "r87",
+  "nome": "Pala D'Oro",
+  "tipo": "extra",
+  "icona": "🍕",
+  "zona": "Nettuno",
+  "lat": 41.4579212,
+  "lon": 12.6619985,
+  "indirizzo": "Via Trentino",
+  "categoria": "Pizza",
+  "maps": "https://maps.app.goo.gl/689XDGYen13z9SrE7"
  }
 ]
